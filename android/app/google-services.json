@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "740972533244",
+    "project_id": "trydeproject",
+    "storage_bucket": "trydeproject.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:740972533244:android:aadc94a07152d18cf78e79",
+        "android_client_info": {
+          "package_name": "com.example.tryde"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAaP7lr632lVXz-Uqw_oZCN8NTuZhsYaNI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
